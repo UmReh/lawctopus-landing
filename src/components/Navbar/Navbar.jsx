@@ -1,5 +1,5 @@
 import "./Navbar.css";
-import logo from "../../assets/lawctopus-logo.webp";
+import logo from "../../assets/Lawctopus-logo.webp";
 import { FaBars, FaTimes } from "react-icons/fa";
 import { useState } from "react";
 

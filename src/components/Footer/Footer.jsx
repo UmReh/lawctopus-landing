@@ -1,5 +1,5 @@
 import "./Footer.css";
-import logo from "../../assets/lawctopus-logo.webp";
+import logo from "../../assets/Lawctopus-logo.webp";
 function Footer() {
   return (
     <footer className="footer">
