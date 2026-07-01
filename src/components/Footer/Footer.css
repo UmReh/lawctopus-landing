@@ -1,0 +1,53 @@
+.footer {
+  padding: 80px 0;
+  background: #0a2540;
+  color: white;
+}
+
+.footer-container {
+  text-align: center;
+}
+
+.footer-logo {
+  width: 180px;
+  margin: 0 auto 30px;
+}
+
+.footer-tagline {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  opacity: 0.9;
+}
+
+.footer-email {
+  color: white;
+  display: inline-block;
+  margin-bottom: 25px;
+  opacity: 0.9;
+  transition: 0.3s;
+}
+
+.footer-email:hover {
+  color: #f2a318;
+}
+
+.footer-copy {
+  opacity: 0.7;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 60px 0;
+  }
+
+  .footer-logo {
+    width: 150px;
+  }
+
+  .footer-tagline,
+  .footer-email,
+  .footer-copy {
+    font-size: 0.95rem;
+  }
+}

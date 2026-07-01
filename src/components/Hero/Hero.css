@@ -1,0 +1,290 @@
+.hero {
+  min-height: calc(100vh - 90px);
+  display: flex;
+  align-items: center;
+  padding: 80px 0;
+}
+
+.hero-container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 80px;
+}
+
+.hero-left {
+  flex: 1;
+  max-width: 520px;
+}
+
+.hero-right {
+  flex: 0.8;
+  margin-top: -20px;
+}
+
+.hero-tag {
+  color: #b00000;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  line-height: 1.2;
+  color: #0a2540;
+  margin-bottom: 30px;
+  max-width: 650px;
+}
+
+.hero-date {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #0a2540;
+  margin-bottom: 25px;
+}
+
+.hero-description {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  max-width: 600px;
+  margin-bottom: 40px;
+}
+
+/* ===================== */
+/* BUTTONS */
+/* ===================== */
+
+.hero-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.primary-btn,
+.secondary-btn {
+  width: 100%;
+  padding: 18px 34px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.primary-btn {
+  background: #b00000;
+  color: white;
+  border: 1px solid #b00000;
+}
+
+.primary-btn:hover {
+  background: white;
+  color: #0a2540;
+  border: 1px solid #d9d9d9;
+}
+
+.secondary-btn {
+  background: white;
+  color: #0a2540;
+  border: 1px solid #d9d9d9;
+}
+
+.secondary-btn:hover {
+  background: #b00000;
+  color: white;
+  border: 1px solid #b00000;
+}
+
+.primary-btn:hover,
+.secondary-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* ===================== */
+/* STATS CARD */
+/* ===================== */
+
+.hero-card {
+  background: white;
+  border: 1px solid #e5e5e5;
+  border-radius: 20px;
+  padding: 35px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.hero-stat {
+  text-align: center;
+}
+
+.hero-stat h2 {
+  color: #b00000;
+  font-size: 2.2rem;
+  margin-bottom: 6px;
+}
+
+.hero-stat p {
+  color: #0a2540;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+/* ===================== */
+/* TABLETS */
+/* ===================== */
+
+@media (max-width: 992px) {
+  .hero {
+    min-height: auto;
+    padding: 70px 0;
+  }
+
+  .hero-container {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .hero-left,
+  .hero-right {
+    width: 100%;
+    max-width: 100%;
+    flex: unset;
+  }
+
+  .hero-right {
+    margin-top: 0;
+  }
+
+  .hero-title {
+    font-size: 3rem;
+    max-width: 700px;
+  }
+
+  .hero-description {
+    max-width: 700px;
+  }
+
+  .hero-card,
+  .hero-buttons {
+    max-width: 650px;
+    margin: 0 auto;
+  }
+
+  .hero-buttons {
+    margin-top: 20px;
+  }
+}
+
+/* ===================== */
+/* LARGE PHONES */
+/* ===================== */
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 50px 0 70px;
+  }
+
+  .hero-container {
+    gap: 35px;
+  }
+
+  .hero-title {
+    font-size: 2.2rem;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    max-width: 450px;
+  }
+
+  .hero-date {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+  }
+
+  .hero-description {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    margin-bottom: 30px;
+    max-width: 500px;
+  }
+
+  .hero-card {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 30px;
+    gap: 25px;
+  }
+
+  .hero-stat h2 {
+    font-size: 2rem;
+  }
+
+  .hero-buttons {
+    gap: 12px;
+    margin-top: 20px;
+  }
+}
+
+/* ===================== */
+/* MOBILE */
+/* ===================== */
+
+@media (max-width: 576px) {
+  .hero {
+    padding: 50px 0;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-tag {
+    font-size: 0.95rem;
+  }
+
+  .hero-date {
+    font-size: 1rem;
+  }
+
+  .hero-description {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  .hero-card {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 25px;
+    gap: 20px;
+  }
+
+  .hero-stat h2 {
+    font-size: 1.8rem;
+  }
+
+  .hero-stat p {
+    font-size: 0.9rem;
+  }
+
+  .primary-btn,
+  .secondary-btn {
+    padding: 16px;
+    font-size: 0.95rem;
+  }
+}
+
+/* ===================== */
+/* VERY SMALL PHONES */
+/* ===================== */
+
+@media (max-width: 380px) {
+  .hero-title {
+    font-size: 1.75rem;
+  }
+
+  .hero-card {
+    grid-template-columns: 1fr;
+  }
+}
